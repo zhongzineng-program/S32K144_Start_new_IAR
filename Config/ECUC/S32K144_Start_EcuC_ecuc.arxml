@@ -463,7 +463,7 @@
                   </PARAMETER-VALUES>
                 </ECUC-CONTAINER-VALUE>
                 <ECUC-CONTAINER-VALUE UUID="e916abcb-486d-4a7f-b369-407fb3bf465d">
-                  <SHORT-NAME>MtECU2_Ipdu_com2pdur</SHORT-NAME>
+                  <SHORT-NAME>MyECU2_Ipdu_com2pdur</SHORT-NAME>
                   <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/MICROSAR/EcuC/EcucPduCollection/Pdu</DEFINITION-REF>
                   <PARAMETER-VALUES>
                     <ECUC-NUMERICAL-PARAM-VALUE>
@@ -477,7 +477,7 @@
                   </PARAMETER-VALUES>
                 </ECUC-CONTAINER-VALUE>
                 <ECUC-CONTAINER-VALUE UUID="c54a33ac-b8d3-4bb2-8f80-25837f8abe01">
-                  <SHORT-NAME>MtECU2_Ipdu_pdur2canif</SHORT-NAME>
+                  <SHORT-NAME>MyECU2_Ipdu_pdur2canif</SHORT-NAME>
                   <DEFINITION-REF DEST="ECUC-PARAM-CONF-CONTAINER-DEF">/MICROSAR/EcuC/EcucPduCollection/Pdu</DEFINITION-REF>
                   <PARAMETER-VALUES>
                     <ECUC-NUMERICAL-PARAM-VALUE>
